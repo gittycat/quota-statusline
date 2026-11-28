@@ -1,0 +1,10 @@
+{
+  "name": "quota-statusline",
+  "version": "0.1.0",
+  "description": "Status line with path, git branch, model, context and 5h/7d subscription quota, shown from the first prompt",
+  "author": {
+    "name": "gittycat"
+  },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

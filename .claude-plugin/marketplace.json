@@ -1,0 +1,13 @@
+{
+  "name": "quota-statusline",
+  "description": "Claude Code status line with 5h/7d subscription quota shown from session start",
+  "owner": {
+    "name": "gittycat"
+  },
+  "plugins": [
+    {
+      "name": "quota-statusline",
+      "source": "./"
+    }
+  ]
+}
